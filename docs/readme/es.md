@@ -6,10 +6,10 @@ Cuatro aplicaciones para macOS sencillas y directas, con los menús y los atajos
 
 ## Instalar
 
-- **[Descargar para Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.13/My-Suite-1.0.13-arm64.pkg)**
-- **[Descargar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.13/My-Suite-1.0.13-x86_64.pkg)**
+- **[Descargar para Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
+- **[Descargar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
 
-El instalador incluye My Explorer 1.0.11, My Notepad 1.0.7, My Paint 1.0.2 y My Calc 1.0. Ábrelo y, en **Personalizar**, elige qué aplicaciones instalar; las cuatro vienen seleccionadas. Está firmado con Developer ID y notarizado por Apple, y está disponible en inglés, portugués, español, francés, alemán, italiano, japonés y coreano.
+El instalador incluye My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2 y My Calc 1.0.1. Ábrelo y, en **Personalizar**, elige qué aplicaciones instalar; las cuatro vienen seleccionadas. Está firmado con Developer ID y notarizado por Apple, y está disponible en inglés, portugués, español, francés, alemán, italiano, japonés y coreano.
 
 Requiere macOS 12 o posterior. My Explorer requiere macOS 14 o posterior: en versiones anteriores aparece sin seleccionar y las otras tres se instalan con normalidad.
 

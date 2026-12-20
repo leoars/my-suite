@@ -6,10 +6,10 @@ Vier einfache, geradlinige Apps für macOS, mit den Menüs und Tastenkürzeln, d
 
 ## Installieren
 
-- **[Für Apple Silicon (M-Serie) herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
-- **[Für Intel herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
+- **[Für Apple Silicon (M-Serie) herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
+- **[Für Intel herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
 
-Das Installationsprogramm enthält My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2 und My Calc 1.0.1. Öffne es und wähle unter **Anpassen**, welche Apps installiert werden sollen; alle vier sind ausgewählt. Es ist mit Developer ID signiert und von Apple notarisiert und spricht Englisch, Portugiesisch, Spanisch, Französisch, Deutsch, Italienisch, Japanisch und Koreanisch.
+Das Installationsprogramm enthält My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 und My Calc 1.0.1. Öffne es und wähle unter **Anpassen**, welche Apps installiert werden sollen; alle vier sind ausgewählt. Es ist mit Developer ID signiert und von Apple notarisiert und spricht Englisch, Portugiesisch, Spanisch, Französisch, Deutsch, Italienisch, Japanisch und Koreanisch.
 
 Erfordert macOS 12 oder neuer. My Explorer erfordert macOS 14 oder neuer: Auf älteren Versionen erscheint es nicht ausgewählt, und die drei anderen werden normal installiert.
 
@@ -39,7 +39,7 @@ Ein Dateimanager mit Ordnerbaum, Tabs, Befehlsleiste und mehreren Ansichten, ver
 - Kopieren und Bewegen mit Fortschritt, Pause und Überprüfung. Wenn der Name bereits vorhanden ist: ersetzen, Ordner zusammenführen, beide behalten oder überspringen.
 - **Rückgängig** für bis zu 20 Kopier-, Verschiebe- und Löschvorgänge der Sitzung und Umbenennen an Ort und Stelle mit F2.
 - Papierkorb im Baum, mit **Zurücklegen**, **Endgültig löschen…** und **Papierkorb entleeren…**.
-- **Als ZIP komprimieren** und **ZIP entpacken**, Drag & Drop zwischen Apps, **Öffnen mit…**, **Teilen…** (auch per AirDrop), Finder-Tags und **Pfad kopieren**.
+- **Als ZIP komprimieren** und **ZIP entpacken**, ein ZIP als Ordner öffnen und seinen Inhalt ändern, Drag & Drop zwischen Apps, **Öffnen mit…**, **Teilen…** (auch per AirDrop), Finder-Tags und **Pfad kopieren**.
 - **Eigenschaften** mit Pfad und Zugriffsrechten; bei einem Volume gesamte, belegte und freie Kapazität.
 - Schnellaktionen für Bilder und PDFs: drehen, in JPEG oder PNG konvertieren und PDF erstellen.
 

@@ -6,10 +6,10 @@
 
 ## 설치
 
-- **[Apple Silicon(M 시리즈)용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
-- **[Intel용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
+- **[Apple Silicon(M 시리즈)용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
+- **[Intel용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
 
-설치 프로그램에는 My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2, My Calc 1.0.1이 들어 있습니다. 설치 프로그램을 열고 **사용자화**에서 설치할 앱을 고르세요. 처음에는 네 가지가 모두 선택되어 있습니다. Developer ID로 서명되었고 Apple의 공증을 받았으며, 영어, 포르투갈어, 스페인어, 프랑스어, 독일어, 이탈리아어, 일본어, 한국어를 지원합니다.
+설치 프로그램에는 My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2, My Calc 1.0.1이 들어 있습니다. 설치 프로그램을 열고 **사용자화**에서 설치할 앱을 고르세요. 처음에는 네 가지가 모두 선택되어 있습니다. Developer ID로 서명되었고 Apple의 공증을 받았으며, 영어, 포르투갈어, 스페인어, 프랑스어, 독일어, 이탈리아어, 일본어, 한국어를 지원합니다.
 
 macOS 12 이상이 필요합니다. My Explorer는 macOS 14 이상이 필요하며, 이전 버전에서는 선택되지 않은 상태로 표시되고 나머지 세 앱은 정상적으로 설치됩니다.
 
@@ -39,7 +39,7 @@ macOS 12 이상이 필요합니다. My Explorer는 macOS 14 이상이 필요하�
 - 복사와 이동은 진행률 표시, 일시 정지, 검증을 지원합니다. 같은 이름이 이미 있으면 대치, 폴더 병합, 둘 다 유지, 건너뛰기 중에서 선택합니다.
 - **실행 취소**로 세션 중의 복사, 이동, 삭제를 최대 20건까지 되돌릴 수 있고, F2 키로 그 자리에서 이름을 바꿀 수 있습니다.
 - 트리에 휴지통이 있으며, **되돌려 놓기**, **영구 삭제…**, **휴지통 비우기…**를 사용할 수 있습니다.
-- **ZIP으로 압축**과 **ZIP 압축 풀기**, 다른 앱과의 드래그 앤 드롭, **다음으로 열기…**, **공유…**(AirDrop 포함), Finder 태그, **경로 복사**.
+- **ZIP으로 압축**과 **ZIP 압축 풀기**, ZIP을 폴더처럼 열어 내용 변경, 다른 앱과의 드래그 앤 드롭, **다음으로 열기…**, **공유…**(AirDrop 포함), Finder 태그, **경로 복사**.
 - **속성**에서 경로와 권한을 확인합니다. 볼륨에서는 전체 용량, 사용한 용량, 남은 용량을 표시합니다.
 - 이미지와 PDF를 위한 빠른 동작: 회전, JPEG 또는 PNG로 변환, PDF 만들기.
 

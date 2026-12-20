@@ -6,10 +6,10 @@ Quattro app per macOS semplici e dirette, con i menu e le scorciatoie che conosc
 
 ## Installare
 
-- **[Scarica per Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
-- **[Scarica per Intel](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
+- **[Scarica per Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
+- **[Scarica per Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
 
-Il programma di installazione include My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2 e My Calc 1.0.1. Aprilo e, in **Personalizza**, scegli quali app installare; sono selezionate tutte e quattro. È firmato con Developer ID e autenticato da Apple tramite notarizzazione, ed è disponibile in inglese, portoghese, spagnolo, francese, tedesco, italiano, giapponese e coreano.
+Il programma di installazione include My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 e My Calc 1.0.1. Aprilo e, in **Personalizza**, scegli quali app installare; sono selezionate tutte e quattro. È firmato con Developer ID e autenticato da Apple tramite notarizzazione, ed è disponibile in inglese, portoghese, spagnolo, francese, tedesco, italiano, giapponese e coreano.
 
 Richiede macOS 12 o successivo. My Explorer richiede macOS 14 o successivo: nelle versioni precedenti compare non selezionato e le altre tre vengono installate normalmente.
 
@@ -39,7 +39,7 @@ Un gestore di file con albero delle cartelle, schede, barra dei comandi e divers
 - Copia e spostamento con avanzamento, pausa e verifica. Se il nome esiste già: sostituire, unire le cartelle, conservare entrambi o ignorare.
 - **Annulla** per un massimo di 20 copie, spostamenti ed eliminazioni della sessione, e rinomina sul posto con F2.
 - Cestino nell’albero, con **Ripristina**, **Elimina definitivamente…** e **Svuota cestino…**.
-- **Comprimi in ZIP** ed **Estrai ZIP**, trascinamento tra le app, **Apri con…**, **Condividi…** (anche tramite AirDrop), tag del Finder e **Copia percorso**.
+- **Comprimi in ZIP** ed **Estrai ZIP**, apertura di uno ZIP come cartella per modificarne il contenuto, trascinamento tra le app, **Apri con…**, **Condividi…** (anche tramite AirDrop), tag del Finder e **Copia percorso**.
 - **Proprietà** con percorso e permessi; su un volume, capacità totale, utilizzata e libera.
 - Azioni rapide per immagini e PDF: ruotare, convertire in JPEG o PNG e creare un PDF.
 

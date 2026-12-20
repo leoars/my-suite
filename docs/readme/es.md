@@ -6,10 +6,10 @@ Cuatro aplicaciones para macOS sencillas y directas, con los menús y los atajos
 
 ## Instalar
 
-- **[Descargar para Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
-- **[Descargar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
+- **[Descargar para Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
+- **[Descargar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
 
-El instalador incluye My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2 y My Calc 1.0.1. Ábrelo y, en **Personalizar**, elige qué aplicaciones instalar; las cuatro vienen seleccionadas. Está firmado con Developer ID y notarizado por Apple, y está disponible en inglés, portugués, español, francés, alemán, italiano, japonés y coreano.
+El instalador incluye My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 y My Calc 1.0.1. Ábrelo y, en **Personalizar**, elige qué aplicaciones instalar; las cuatro vienen seleccionadas. Está firmado con Developer ID y notarizado por Apple, y está disponible en inglés, portugués, español, francés, alemán, italiano, japonés y coreano.
 
 Requiere macOS 12 o posterior. My Explorer requiere macOS 14 o posterior: en versiones anteriores aparece sin seleccionar y las otras tres se instalan con normalidad.
 
@@ -39,7 +39,7 @@ Un gestor de archivos con árbol de carpetas, pestañas, barra de comandos y var
 - Copiar y mover con progreso, pausa y verificación. Si el nombre ya existe: reemplazar, combinar carpetas, conservar ambos u omitir.
 - **Deshacer** para hasta 20 copias, traslados y eliminaciones de la sesión, y cambiar el nombre en el propio lugar con F2.
 - Papelera en el árbol, con **Restaurar**, **Eliminar definitivamente…** y **Vaciar papelera…**.
-- **Comprimir en ZIP** y **Extraer ZIP**, arrastrar y soltar entre aplicaciones, **Abrir con…**, **Compartir…** (también por AirDrop), etiquetas del Finder y **Copiar ruta**.
+- **Comprimir en ZIP** y **Extraer ZIP**, abrir un ZIP como carpeta para cambiar su contenido, arrastrar y soltar entre aplicaciones, **Abrir con…**, **Compartir…** (también por AirDrop), etiquetas del Finder y **Copiar ruta**.
 - **Propiedades** con ruta y permisos; en un volumen, capacidad total, usada y libre.
 - Acciones rápidas para imágenes y PDF: girar, convertir a JPEG o PNG y crear un PDF.
 

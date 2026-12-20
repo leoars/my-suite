@@ -6,10 +6,10 @@ Four simple, straightforward apps for macOS, with the menus and shortcuts you al
 
 ## Install
 
-- **[Download for Apple Silicon (M-series)](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
-- **[Download for Intel](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
+- **[Download for Apple Silicon (M-series)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
+- **[Download for Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
 
-The installer brings My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2 and My Calc 1.0.1. Open it and, under **Customize**, choose which apps to install; all four come selected. It is signed with Developer ID and notarized by Apple, and speaks English, Portuguese, Spanish, French, German, Italian, Japanese and Korean.
+The installer brings My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 and My Calc 1.0.1. Open it and, under **Customize**, choose which apps to install; all four come selected. It is signed with Developer ID and notarized by Apple, and speaks English, Portuguese, Spanish, French, German, Italian, Japanese and Korean.
 
 Requires macOS 12 or later. My Explorer requires macOS 14 or later: on earlier versions it appears unselected and the other three are installed normally.
 
@@ -39,7 +39,7 @@ A file manager with a folder tree, tabs, a command bar and several views, workin
 - Copy and move with progress, pause and verification. If the name already exists: replace, merge folders, keep both or skip.
 - **Undo** for up to 20 copies, moves and deletions in the session, and rename in place with F2.
 - Trash in the tree, with **Put Back**, **Delete Permanently…** and **Empty Trash…**.
-- **Compress to ZIP** and **Extract ZIP**, drag and drop between apps, **Open with…**, **Share…** (including AirDrop), Finder tags and **Copy path**.
+- **Compress to ZIP** and **Extract ZIP**, opening a ZIP as a folder to change what is inside, drag and drop between apps, **Open with…**, **Share…** (including AirDrop), Finder tags and **Copy path**.
 - **Properties** with path and permissions; on a volume, total, used and free capacity.
 - Quick actions for images and PDFs: rotate, convert to JPEG or PNG, and create a PDF.
 

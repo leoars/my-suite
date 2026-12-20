@@ -6,10 +6,10 @@ Quatre applications pour macOS, simples et directes, avec les menus et les racco
 
 ## Installer
 
-- **[Télécharger pour Apple Silicon (série M)](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-arm64.pkg)**
-- **[Télécharger pour Intel](https://github.com/leoars/my-suite/releases/download/1.0.14/My-Suite-1.0.14-x86_64.pkg)**
+- **[Télécharger pour Apple Silicon (série M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
+- **[Télécharger pour Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
 
-Le programme d’installation contient My Explorer 1.0.12, My Notepad 1.0.7, My Paint 1.0.2 et My Calc 1.0.1. Ouvrez-le et, dans **Personnaliser**, choisissez les applications à installer ; les quatre sont cochées. Il est signé avec Developer ID et notarié par Apple, et il est disponible en anglais, portugais, espagnol, français, allemand, italien, japonais et coréen.
+Le programme d’installation contient My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 et My Calc 1.0.1. Ouvrez-le et, dans **Personnaliser**, choisissez les applications à installer ; les quatre sont cochées. Il est signé avec Developer ID et notarié par Apple, et il est disponible en anglais, portugais, espagnol, français, allemand, italien, japonais et coréen.
 
 Nécessite macOS 12 ou ultérieur. My Explorer nécessite macOS 14 ou ultérieur : sur les versions antérieures, il apparaît décoché et les trois autres s’installent normalement.
 
@@ -39,7 +39,7 @@ Un gestionnaire de fichiers avec arborescence des dossiers, onglets, barre de co
 - Copie et déplacement avec progression, pause et vérification. Si le nom existe déjà : remplacer, fusionner les dossiers, conserver les deux ou ignorer.
 - **Annuler** pour un maximum de 20 copies, déplacements et suppressions de la session, et renommage sur place avec F2.
 - Corbeille dans l’arborescence, avec **Remettre**, **Supprimer définitivement…** et **Vider la corbeille…**.
-- **Compresser en ZIP** et **Extraire le ZIP**, glisser-déposer entre applications, **Ouvrir avec…**, **Partager…** (y compris par AirDrop), étiquettes du Finder et **Copier le chemin**.
+- **Compresser en ZIP** et **Extraire le ZIP**, ouvrir un ZIP comme un dossier pour en modifier le contenu, glisser-déposer entre applications, **Ouvrir avec…**, **Partager…** (y compris par AirDrop), étiquettes du Finder et **Copier le chemin**.
 - **Propriétés** avec le chemin et les autorisations ; pour un volume, capacité totale, utilisée et libre.
 - Actions rapides pour les images et les PDF : faire pivoter, convertir en JPEG ou PNG et créer un PDF.
 

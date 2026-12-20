@@ -6,10 +6,10 @@ Quattro app per macOS semplici e dirette, con i menu e le scorciatoie che conosc
 
 ## Installare
 
-- **[Scarica per Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
-- **[Scarica per Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
+- **[Scarica per Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-arm64.pkg)**
+- **[Scarica per Intel](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-x86_64.pkg)**
 
-Il programma di installazione include My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 e My Calc 1.0.1. Aprilo e, in **Personalizza**, scegli quali app installare; sono selezionate tutte e quattro. È firmato con Developer ID e autenticato da Apple tramite notarizzazione, ed è disponibile in inglese, portoghese, spagnolo, francese, tedesco, italiano, giapponese e coreano.
+Il programma di installazione include My Explorer 1.0.14, My Notepad 1.0.7, My Paint 1.0.2 e My Calc 1.0.1. Aprilo e, in **Personalizza**, scegli quali app installare; sono selezionate tutte e quattro. È firmato con Developer ID e autenticato da Apple tramite notarizzazione, ed è disponibile in inglese, portoghese, spagnolo, francese, tedesco, italiano, giapponese e coreano.
 
 Richiede macOS 12 o successivo. My Explorer richiede macOS 14 o successivo: nelle versioni precedenti compare non selezionato e le altre tre vengono installate normalmente.
 
@@ -46,6 +46,7 @@ Un gestore di file con albero delle cartelle, schede, barra dei comandi e divers
 ### Anteprima e contenuti multimediali
 
 - Il riquadro di anteprima mostra immagini, video e audio con i controlli di riproduzione, i PDF con lo scorrimento delle pagine, il Markdown formattato (con tabelle, elenchi di attività ed evidenziazione del codice, o il sorgente) e gli altri tipi tramite Visualizzazione rapida (Quick Look).
+- Il riquadro mostra anche codice e JSON a colori (il JSON con livelli che si comprimono), l’HTML come pagina senza accesso alla rete, CSV e TSV come tabella e l’elenco del contenuto degli archivi (ZIP, TAR, 7z, RAR), senza estrarre nulla.
 - Un visualizzatore dedicato apre immagini, video e audio, scorre i file della cartella con le frecce e ingrandisce dall’1% all’800%. Le immagini animate (WebP, GIF, APNG) vengono riprodotte.
 
 ### Riconoscimento del testo (OCR)

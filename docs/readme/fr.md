@@ -6,10 +6,10 @@ Quatre applications pour macOS, simples et directes, avec les menus et les racco
 
 ## Installer
 
-- **[Télécharger pour Apple Silicon (série M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
-- **[Télécharger pour Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
+- **[Télécharger pour Apple Silicon (série M)](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-arm64.pkg)**
+- **[Télécharger pour Intel](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-x86_64.pkg)**
 
-Le programme d’installation contient My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 et My Calc 1.0.1. Ouvrez-le et, dans **Personnaliser**, choisissez les applications à installer ; les quatre sont cochées. Il est signé avec Developer ID et notarié par Apple, et il est disponible en anglais, portugais, espagnol, français, allemand, italien, japonais et coréen.
+Le programme d’installation contient My Explorer 1.0.14, My Notepad 1.0.7, My Paint 1.0.2 et My Calc 1.0.1. Ouvrez-le et, dans **Personnaliser**, choisissez les applications à installer ; les quatre sont cochées. Il est signé avec Developer ID et notarié par Apple, et il est disponible en anglais, portugais, espagnol, français, allemand, italien, japonais et coréen.
 
 Nécessite macOS 12 ou ultérieur. My Explorer nécessite macOS 14 ou ultérieur : sur les versions antérieures, il apparaît décoché et les trois autres s’installent normalement.
 
@@ -46,6 +46,7 @@ Un gestionnaire de fichiers avec arborescence des dossiers, onglets, barre de co
 ### Aperçu et multimédia
 
 - Le volet d’aperçu affiche les images, la vidéo et l’audio avec des commandes de lecture, les PDF avec le défilement des pages, le Markdown mis en forme (avec tableaux, listes de tâches et coloration du code, ou la source) et les autres types grâce à Coup d’œil (Quick Look).
+- Le volet affiche aussi le code et le JSON en couleur (le JSON avec des niveaux qui se replient), le HTML comme une page sans accès au réseau, les CSV et TSV sous forme de tableau et la liste du contenu des archives (ZIP, TAR, 7z, RAR), sans rien extraire.
 - Une visionneuse dédiée ouvre les images, les vidéos et les fichiers audio, passe d’un fichier du dossier à l’autre avec les flèches et zoome de 1 % à 800 %. Les images animées (WebP, GIF, APNG) sont lues.
 
 ### Reconnaissance de texte (OCR)

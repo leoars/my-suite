@@ -6,10 +6,10 @@
 
 ## 설치
 
-- **[Apple Silicon(M 시리즈)용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
-- **[Intel용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
+- **[Apple Silicon(M 시리즈)용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-arm64.pkg)**
+- **[Intel용 다운로드](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-x86_64.pkg)**
 
-설치 프로그램에는 My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2, My Calc 1.0.1이 들어 있습니다. 설치 프로그램을 열고 **사용자화**에서 설치할 앱을 고르세요. 처음에는 네 가지가 모두 선택되어 있습니다. Developer ID로 서명되었고 Apple의 공증을 받았으며, 영어, 포르투갈어, 스페인어, 프랑스어, 독일어, 이탈리아어, 일본어, 한국어를 지원합니다.
+설치 프로그램에는 My Explorer 1.0.14, My Notepad 1.0.7, My Paint 1.0.2, My Calc 1.0.1이 들어 있습니다. 설치 프로그램을 열고 **사용자화**에서 설치할 앱을 고르세요. 처음에는 네 가지가 모두 선택되어 있습니다. Developer ID로 서명되었고 Apple의 공증을 받았으며, 영어, 포르투갈어, 스페인어, 프랑스어, 독일어, 이탈리아어, 일본어, 한국어를 지원합니다.
 
 macOS 12 이상이 필요합니다. My Explorer는 macOS 14 이상이 필요하며, 이전 버전에서는 선택되지 않은 상태로 표시되고 나머지 세 앱은 정상적으로 설치됩니다.
 
@@ -46,6 +46,7 @@ macOS 12 이상이 필요합니다. My Explorer는 macOS 14 이상이 필요하�
 ### 미리 보기와 미디어
 
 - 미리 보기 창은 이미지, 재생 제어기가 있는 비디오와 오디오, 페이지를 넘길 수 있는 PDF, 서식이 적용된 Markdown(표, 작업 목록, 코드 강조 또는 소스)을 보여 주며, 그 밖의 유형은 훑어보기로 표시합니다.
+- 미리 보기 창은 색상이 적용된 코드와 JSON(JSON은 단계를 접을 수 있음), 네트워크에 접근하지 않는 페이지로서의 HTML, 표로 된 CSV와 TSV, 압축 파일(ZIP, TAR, 7z, RAR)의 내용 목록도 아무것도 풀지 않고 보여 줍니다.
 - 전용 뷰어는 이미지, 비디오, 오디오를 열고, 화살표 키로 폴더의 파일을 차례로 넘기며, 1%에서 800%까지 확대/축소합니다. 움직이는 이미지(WebP, GIF, APNG)는 재생됩니다.
 
 ### 텍스트 인식(OCR)

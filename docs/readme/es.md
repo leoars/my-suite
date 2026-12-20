@@ -6,10 +6,10 @@ Cuatro aplicaciones para macOS sencillas y directas, con los menús y los atajos
 
 ## Instalar
 
-- **[Descargar para Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
-- **[Descargar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
+- **[Descargar para Apple Silicon (serie M)](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-arm64.pkg)**
+- **[Descargar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-x86_64.pkg)**
 
-El instalador incluye My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 y My Calc 1.0.1. Ábrelo y, en **Personalizar**, elige qué aplicaciones instalar; las cuatro vienen seleccionadas. Está firmado con Developer ID y notarizado por Apple, y está disponible en inglés, portugués, español, francés, alemán, italiano, japonés y coreano.
+El instalador incluye My Explorer 1.0.14, My Notepad 1.0.7, My Paint 1.0.2 y My Calc 1.0.1. Ábrelo y, en **Personalizar**, elige qué aplicaciones instalar; las cuatro vienen seleccionadas. Está firmado con Developer ID y notarizado por Apple, y está disponible en inglés, portugués, español, francés, alemán, italiano, japonés y coreano.
 
 Requiere macOS 12 o posterior. My Explorer requiere macOS 14 o posterior: en versiones anteriores aparece sin seleccionar y las otras tres se instalan con normalidad.
 
@@ -46,6 +46,7 @@ Un gestor de archivos con árbol de carpetas, pestañas, barra de comandos y var
 ### Vista previa y multimedia
 
 - El panel de vista previa muestra imágenes, vídeo y audio con controles de reproducción, PDF con paso de páginas, Markdown con formato (con tablas, listas de tareas y resaltado de código, o el código fuente) y los demás tipos mediante Vista Rápida (Quick Look).
+- El panel también muestra código y JSON en color (el JSON con niveles que se contraen), HTML como página sin acceso a la red, CSV y TSV como tabla y la lista del contenido de los archivos comprimidos (ZIP, TAR, 7z, RAR), sin extraer nada.
 - Un visor propio abre imágenes, vídeos y audio, avanza por los archivos de la carpeta con las flechas y permite un zoom del 1 % al 800 %. Las imágenes animadas (WebP, GIF, APNG) se reproducen.
 
 ### Reconocimiento de texto (OCR)

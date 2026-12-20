@@ -6,10 +6,10 @@ Vier einfache, geradlinige Apps für macOS, mit den Menüs und Tastenkürzeln, d
 
 ## Installieren
 
-- **[Für Apple Silicon (M-Serie) herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
-- **[Für Intel herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
+- **[Für Apple Silicon (M-Serie) herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-arm64.pkg)**
+- **[Für Intel herunterladen](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-x86_64.pkg)**
 
-Das Installationsprogramm enthält My Explorer 1.0.13, My Notepad 1.0.7, My Paint 1.0.2 und My Calc 1.0.1. Öffne es und wähle unter **Anpassen**, welche Apps installiert werden sollen; alle vier sind ausgewählt. Es ist mit Developer ID signiert und von Apple notarisiert und spricht Englisch, Portugiesisch, Spanisch, Französisch, Deutsch, Italienisch, Japanisch und Koreanisch.
+Das Installationsprogramm enthält My Explorer 1.0.14, My Notepad 1.0.7, My Paint 1.0.2 und My Calc 1.0.1. Öffne es und wähle unter **Anpassen**, welche Apps installiert werden sollen; alle vier sind ausgewählt. Es ist mit Developer ID signiert und von Apple notarisiert und spricht Englisch, Portugiesisch, Spanisch, Französisch, Deutsch, Italienisch, Japanisch und Koreanisch.
 
 Erfordert macOS 12 oder neuer. My Explorer erfordert macOS 14 oder neuer: Auf älteren Versionen erscheint es nicht ausgewählt, und die drei anderen werden normal installiert.
 
@@ -46,6 +46,7 @@ Ein Dateimanager mit Ordnerbaum, Tabs, Befehlsleiste und mehreren Ansichten, ver
 ### Vorschau und Medien
 
 - Der Vorschaubereich zeigt Bilder, Video und Audio mit Wiedergabesteuerung, PDFs zum Blättern, formatiertes Markdown (mit Tabellen, Aufgabenlisten und Codehervorhebung oder als Quelltext) und alle übrigen Typen über die Übersicht (Quick Look).
+- Der Bereich zeigt außerdem Code und JSON farbig (JSON mit einklappbaren Ebenen), HTML als Seite ohne Netzwerkzugriff, CSV und TSV als Tabelle und die Inhaltsliste von Archiven (ZIP, TAR, 7z, RAR), ohne etwas zu entpacken.
 - Ein eigener Betrachter öffnet Bilder, Videos und Audiodateien, wechselt mit den Pfeiltasten durch die Dateien des Ordners und zoomt von 1 % bis 800 %. Animierte Bilder (WebP, GIF, APNG) werden abgespielt.
 
 ### Texterkennung (OCR)

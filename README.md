@@ -6,10 +6,10 @@ Quatro aplicativos para macOS simples e diretos, com os menus e os atalhos de se
 
 ## Instalar
 
-- **[Baixar para Apple Silicon (série M)](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-arm64.pkg)**
-- **[Baixar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.15/My-Suite-1.0.15-x86_64.pkg)**
+- **[Baixar para Apple Silicon (série M)](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-arm64.pkg)**
+- **[Baixar para Intel](https://github.com/leoars/my-suite/releases/download/1.0.16/My-Suite-1.0.16-x86_64.pkg)**
 
-O instalador traz o My Explorer 1.0.13, o My Notepad 1.0.7, o My Paint 1.0.2 e o My Calc 1.0.1. Abra-o e, em **Personalizar**, escolha quais aplicativos instalar; os quatro vêm marcados. Ele é assinado com Developer ID e notarizado pela Apple, e fala português, inglês, espanhol, francês, alemão, italiano, japonês e coreano.
+O instalador traz o My Explorer 1.0.14, o My Notepad 1.0.7, o My Paint 1.0.2 e o My Calc 1.0.1. Abra-o e, em **Personalizar**, escolha quais aplicativos instalar; os quatro vêm marcados. Ele é assinado com Developer ID e notarizado pela Apple, e fala português, inglês, espanhol, francês, alemão, italiano, japonês e coreano.
 
 Requer macOS 12 ou posterior. O My Explorer requer macOS 14 ou posterior: em versões anteriores ele aparece desmarcado e os outros três são instalados normalmente.
 
@@ -46,6 +46,7 @@ Gerenciador de arquivos com árvore de pastas, abas, barra de comandos e várias
 ### Visualização e mídia
 
 - O painel de visualização mostra imagens, vídeo e áudio com controles de reprodução, PDF com passagem de páginas, Markdown formatado (com tabelas, listas de tarefas e realce de código, ou o código-fonte) e os demais tipos pelo Quick Look.
+- O painel também mostra código e JSON coloridos (o JSON com níveis que se recolhem), HTML como página sem acesso à rede, CSV e TSV em tabela e a lista do conteúdo de arquivos compactados (ZIP, TAR, 7z, RAR), sem extrair nada.
 - Um visualizador próprio abre imagens, vídeos e áudios, avança pelos arquivos da pasta com as setas e dá zoom de 1% a 800%. Imagens animadas (WebP, GIF, APNG) são reproduzidas.
 
 ### Reconhecimento de texto (OCR)

@@ -12,10 +12,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 version=$(cat VERSION)
-explorer="${EXPLORER_APP:-../My Explorer - Private/dist/My Explorer.app}"
-notepad="${NOTEPAD_DIST:-../My Notepad - Private/dist}"
-paint="${PAINT_DIST:-../My Paint - Private/dist}"
-calc="${CALC_DIST:-../My Calc - Private/dist}"
+explorer="${EXPLORER_APP:-../My Explorer/My Explorer Private/dist/My Explorer.app}"
+notepad="${NOTEPAD_DIST:-../My Notepad/My Notepad Private/dist}"
+paint="${PAINT_DIST:-../My Paint/My Paint Private/dist}"
+calc="${CALC_DIST:-../My Calc/My Calc Private/dist}"
 
 read_plist() { /usr/libexec/PlistBuddy -c "Print $2" "$1/Contents/Info.plist"; }
 newest() { ls "$1"/$2 2>/dev/null | sort -V | tail -1; }
